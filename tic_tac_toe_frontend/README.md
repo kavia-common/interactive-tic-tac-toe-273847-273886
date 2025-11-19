@@ -1,82 +1,52 @@
-# Lightweight React Template for KAVIA
+# Tic Tac Toe – Ocean Professional React UI
 
-This project provides a minimal React template with a clean, modern UI and minimal dependencies.
+A modern, accessible, and responsive Tic Tac Toe app themed with Ocean Professional blue and amber branding.
 
 ## Features
 
-- **Lightweight**: No heavy UI frameworks - uses only vanilla CSS and React
-- **Modern UI**: Clean, responsive design with KAVIA brand styling
-- **Fast**: Minimal dependencies for quick loading times
-- **Simple**: Easy to understand and modify
+- **Clean 3x3 grid**, clickable and keyboard-navigable
+- **Current player, win, draw status**
+- **Move history** and time travel (undo to any move)
+- **New Game** button
+- Designed for **keyboard, mouse, and screen readers** (ARIA roles, focus ring, labels)
+- **Responsive** on mobile and desktop
+- Uses **modular React functional components** and hooks
+- **No hardcoded secrets**; reads all config from `process.env`
+- **Ocean Professional Theme**: #2563EB, #F59E0B, subtle gradients, rounded corners, minimalist style
 
 ## Getting Started
 
-In the project directory, you can run:
+**Run locally:**
+```sh
+npm install
+npm start
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### `npm start`
-
-Runs the app in development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-### `npm test`
-
-Launches the test runner in interactive watch mode.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-## Customization
-
-### Colors
-
-The main brand colors are defined as CSS variables in `src/App.css`:
-
-```css
-:root {
-  --kavia-orange: #E87A41;
-  --kavia-dark: #1A1A1A;
-  --text-color: #ffffff;
-  --text-secondary: rgba(255, 255, 255, 0.7);
-  --border-color: rgba(255, 255, 255, 0.1);
-}
+**Run tests:**  
+```sh
+npm test
 ```
 
-### Components
+**Build for production:**  
+```sh
+npm run build
+```
 
-This template uses pure HTML/CSS components instead of a UI framework. You can find component styles in `src/App.css`. 
+## Accessibility
 
-Common components include:
-- Buttons (`.btn`, `.btn-large`)
-- Container (`.container`)
-- Navigation (`.navbar`)
-- Typography (`.title`, `.subtitle`, `.description`)
+- Board uses <kbd>Tab</kbd> and <kbd>Arrow Keys</kbd> for navigation, <kbd>Enter</kbd> or <kbd>Space</kbd> to play.
+- ARIA roles: <code>grid</code>, <code>gridcell</code>, <code>aria-selected</code> as appropriate.
+- Announces win/draw and move via status bar (aria-live="polite").
 
-## Learn More
+## Styling/Customization
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Theme colors and board styles are in `src/App.css`, and modular component styles are inline for high contrast and code portability.
 
-### Code Splitting
+## Environment Variables
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+All settings are read from `process.env.REACT_APP_*` (see `.env.example` if needed). **No secrets or credentials are hardcoded.**
 
-### Analyzing the Bundle Size
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT
